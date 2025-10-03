@@ -74,6 +74,16 @@ Berdasarkan analisis dari dashboard yang telah dibuat, ditemukan beberapa wawasa
 
 - Pengaruh Keseimbangan Kehidupan Kerja (Work-Life Balance): Sebagian besar karyawan yang keluar memiliki skor Work-Life Balance di angka 3 (dari skala yang kemungkinan 1-4). Walaupun skor ini terlihat baik, jumlah absolut yang tinggi menunjukkan bahwa persepsi "cukup seimbang" mungkin belum memadai untuk mencegah mereka mencari peluang di tempat lain.
 
+Akses Dashboard
+Untuk dapat melihat dan berinteraksi dengan dashboard secara langsung, reviewer dapat menggunakan kredensial berikut:
+```
+Username: ferniansyahi@gmail.com
+```
+```
+Password: ihsan123
+```
+
+
 ## Conclusion
 Berdasarkan analisis data, dapat disimpulkan bahwa attrition di Perusahaan Jaya Jaya Maju didorong oleh beberapa faktor utama. Karyawan yang paling berisiko untuk mengundurkan diri adalah mereka yang:
 
